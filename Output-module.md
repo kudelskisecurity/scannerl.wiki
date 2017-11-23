@@ -1,3 +1,8 @@
+Content:
+
+* [Implement an output module](implement-an-output-module)
+* [Output modes](output-modes)
+
 # Implement an output module
 
 Scannerl is modular and one can add his/her own output module(s).
