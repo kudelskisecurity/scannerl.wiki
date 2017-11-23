@@ -1,6 +1,7 @@
 Content:
 
 * [Implement a fingerprinting module](implement-a-fingerprinting-module)
+* [callback_next_step](callback_next_step)
 * [Certificate check and SNI](certificate-check-and-sni)
 * [Overwrite socket arguments](overwrite-socket-arguments)
 
@@ -20,6 +21,20 @@ All fingerprinting modules are based on the [fp_module](https://github.com/kudel
 * `callback_next_step/1`: is explained below 
 
 Skeletons are available in [this folder](https://github.com/kudelskisecurity/scannerl/tree/master/skeletons) to get started.
+
+# callback_next_step
+
+This function is the callback of your module. Scannerl will handle the entire transport layer communication (connecting, sending data, receiving responses, ...) and will call the fingerprinting module after each of these steps in order to know what to do next.
+
+The different return values are available in the [fp_module](https://github.com/kudelskisecurity/scannerl/blob/master/src/fpmodules/fp_module.erl) file:
+* `continue` will instruct scannerl to keep interacting with the remote host. Its format is `{continue, Nbpacket, Payload, ModData}`.
+  * `Nbpacket` defines the maximum number of packet to receive before calling the callback again
+  * `Payload` defines the payload to send to the remote host
+  * `ModData` is the data that will be provided back to `callback_next_step` next time it is called. It's up to the module to store whatever is needed in there.
+* `restart` will instruct scannerl to entirely restart the communication with the remote host. Its format is `{restart, {Target, Port}, ModData}`.
+  * `{Target, Port}` defines the target and the port to communicate with
+  * `ModData` is user data as for `continue`
+* `results instructs scannerl that the fingerprinting is done and some results need to be forwarded to output. Its format is `{result, Result}`. See [readme](https://github.com/kudelskisecurity/scannerl#result-format) for more info on the result format.
 
 # Certificate check and SNI
 
