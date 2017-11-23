@@ -24,6 +24,8 @@ Each provided output module uses the [out_behavior](https://github.com/kudelskis
 
 Only results are sent to the `output` function of the output module. See the [readme](https://github.com/kudelskisecurity/scannerl#result-format) for more info on result formats.
 
+Skeletons are available in [this folder](https://github.com/kudelskisecurity/scannerl/tree/master/skeletons) to get started.
+
 # Output modes
 
 Besides using different output modules, several modes can be chosen.
