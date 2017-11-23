@@ -24,7 +24,7 @@ Scannerl will act differently depending on the type of target:
 
 * for an IP: use as is
 * for a hostname: use as is
-* for a CIDR: sub-divise in /24 (per default, can be change with -c)
+* for a CIDR: sub-divise in /24 (per default, can be change with the `-c` switch)
 
 # Port specification
 
