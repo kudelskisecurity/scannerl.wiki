@@ -1,3 +1,7 @@
+# Implement an output module
+
+WIP
+
 # Overwrite socket argument
 
 It might be useful sometimes to be able to overwrite the socket argument used by scannerl to communicate with remote hosts. This can be done using the `-K` switch from the command line. `-K` expects a comma separated list of element in one of the below format
