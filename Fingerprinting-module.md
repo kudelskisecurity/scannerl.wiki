@@ -19,6 +19,8 @@ All fingerprinting modules are based on the [fp_module](https://github.com/kudel
 * `get_arguments/0`: is called when the -l switch is provided to get the arguments.
 * `callback_next_step/1`: is explained below 
 
+Skeletons are available in [this folder](https://github.com/kudelskisecurity/scannerl/tree/master/skeletons) to get started.
+
 # Certificate check and SNI
 
 For modules of type *ssl*, the following additional options are available:
