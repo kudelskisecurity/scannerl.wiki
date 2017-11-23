@@ -11,3 +11,5 @@ For more information on how to implement your own module, see the following page
 
 * [[Fingerprinting module]]
 * [[Output module]]
+
+Skeletons are available in the [skeletons](https://github.com/kudelskisecurity/scannerl/tree/master/skeletons) directory.
