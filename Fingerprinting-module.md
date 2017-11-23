@@ -16,8 +16,8 @@ All fingerprinting modules are based on the [fp_module](https://github.com/kudel
   * `timeout`: the timeout in milli-seconds (can be overwritten with the `-t` switch)
   * `maxpkt`: max number of packets to handle (can be overwritten with the `-j` switch)
   * `fsmopts` for an *ssl* module: provides the option to the socket, especially related to *sslcheck* and *sni*
-* `get_description/0`: is called when the -l switch is provided to show a short description of the modules.
-* `get_arguments/0`: is called when the -l switch is provided to get the arguments.
+* `get_description/0`: is called when the `-l` switch is provided to show a short description of the modules.
+* `get_arguments/0`: is called when the `-l` switch is provided to get the arguments.
 * `callback_next_step/1`: is explained below 
 
 Skeletons are available in [this folder](https://github.com/kudelskisecurity/scannerl/tree/master/skeletons) to get started.
@@ -26,15 +26,37 @@ Skeletons are available in [this folder](https://github.com/kudelskisecurity/sca
 
 This function is the callback of your module. Scannerl will handle the entire transport layer communication (connecting, sending data, receiving responses, ...) and will call the fingerprinting module after each of these steps in order to know what to do next.
 
-The different return values are available in the [fp_module](https://github.com/kudelskisecurity/scannerl/blob/master/src/fpmodules/fp_module.erl) file:
-* `continue` will instruct scannerl to keep interacting with the remote host. Its format is `{continue, Nbpacket, Payload, ModData}`.
+The argument provided to `callback_next_step` is a record of type [args](https://github.com/kudelskisecurity/scannerl/blob/master/src/includes/args.hrl) containing all information on the target and more.
+
+The return value gives information to scannerl on what to do next. The different return values are available in the [fp_module](https://github.com/kudelskisecurity/scannerl/blob/master/src/fpmodules/fp_module.erl) file:
+* **continue** instructs scannerl to keep interacting with the remote host. Its format is `{continue, Nbpacket, Payload, ModData}`.
   * `Nbpacket` defines the maximum number of packet to receive before calling the callback again
   * `Payload` defines the payload to send to the remote host
-  * `ModData` is the data that will be provided back to `callback_next_step` next time it is called. It's up to the module to store whatever is needed in there.
-* `restart` will instruct scannerl to entirely restart the communication with the remote host. Its format is `{restart, {Target, Port}, ModData}`.
+  * `ModData` is the data that will be provided back to `callback_next_step` through `Args#args.moddata` next time it is called. It's up to the module to store whatever is needed in there.
+* **restart** instructs scannerl to entirely restart the communication with the remote host. Its format is `{restart, {Target, Port}, ModData}`.
   * `{Target, Port}` defines the target and the port to communicate with
   * `ModData` is user data as for `continue`
-* `results instructs scannerl that the fingerprinting is done and some results need to be forwarded to output. Its format is `{result, Result}`. See [readme](https://github.com/kudelskisecurity/scannerl#result-format) for more info on the result format.
+* **results** instructs scannerl that the fingerprinting is done and some results need to be forwarded to output. Its format is `{result, Result}`. See [readme](https://github.com/kudelskisecurity/scannerl#result-format) for more info on the result format.
+
+A typical implementation:
+```
+callback_next_step(Args) when Args#args.moddata == undefined ->
+  % TODO
+  {continue, Args#args.maxpkt, "TODO", true};
+callback_next_step(Args) when Args#args.packetrcv < 1 ->
+  {result, {{error,up}, timeout}};
+callback_next_step(Args) ->
+  % TODO parse
+  {result, {ok, result}, ok}.
+```
+
+Different elements from the [args](https://github.com/kudelskisecurity/scannerl/blob/master/src/includes/args.hrl) record can be used within a fingerprinting module:
+* `Args#args.moddata` is the user data. It is especially used to detect the first call as it will be set to `undefined` (see the first function above).
+* `Args#args.packetrcv` is a counter that is set before each callback to the number of packets received.
+* `Args#args.target` is the target.
+* `Args#args.datarcv` is the payload received from the remote host.
+
+See the [args record](https://github.com/kudelskisecurity/scannerl/blob/master/src/includes/args.hrl) for more info on the available fields.
 
 # Certificate check and SNI
 
