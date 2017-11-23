@@ -2,6 +2,7 @@ Content:
 
 * [Implement an output module](implement-an-output-module)
 * [Output modes](output-modes)
+* [Examples](examples)
 
 # Implement an output module
 
@@ -40,3 +41,7 @@ with this mode, the output file will be written in each node and you'll have
 to aggregate them by hand.
 * `--outmode` greater than 1: results are sent to the broker by the fingeprinting process. The value (greater than 1) will define the buffering that will be used before outputting. This is typically used for outputting
 to a databases.
+
+# Examples
+
+See the existing modules under https://github.com/kudelskisecurity/scannerl/tree/master/src/outmodules
