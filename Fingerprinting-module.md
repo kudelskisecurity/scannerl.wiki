@@ -4,6 +4,7 @@ Content:
 * [callback_next_step](callback_next_step)
 * [Certificate check and SNI](certificate-check-and-sni)
 * [Overwrite socket arguments](overwrite-socket-arguments)
+* [Examples](examples)
 
 # Implement a fingerprinting module
 
@@ -99,3 +100,7 @@ Here are the lists of options:
 * UDP see sockopt: http://erlang.org/doc/man/gen_udp.html#type-option_name
 * SSL see ssl_option: http://erlang.org/doc/man/ssl.html
 * for SSL these additional options are available, see above [Certificate check and SNI](certificate-check-and-sni)
+
+# Examples
+
+See the existing modules under https://github.com/kudelskisecurity/scannerl/tree/master/src/fpmodules
