@@ -18,6 +18,9 @@ Each target (either on the CLI or through a file) can be specified in different 
 * `(-d|-D) test.com` - a domain
 * `(-d|-D) test.com:123` - a domain on a port
 
+Each of the above can have an additional argument added with a `+` separator. It must be added to the end.
+This argument can be used within a fingerprinting module by accessing `Args#args.tgtarg`.
+
 # Target distribution
 
 Scannerl will act differently depending on the type of target:
