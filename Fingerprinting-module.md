@@ -56,6 +56,7 @@ Different elements from the [args](https://github.com/kudelskisecurity/scannerl/
 * `Args#args.packetrcv` is a counter that is set before each callback to the number of packets received.
 * `Args#args.target` is the target.
 * `Args#args.datarcv` is the payload received from the remote host.
+* `Args#args.tgtarg` is the target specific argument (see [usage](https://github.com/kudelskisecurity/scannerl/wiki/Usage))
 
 See the [args record](https://github.com/kudelskisecurity/scannerl/blob/master/src/includes/args.hrl) for more info on the available fields.
 
