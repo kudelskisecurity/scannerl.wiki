@@ -1,10 +1,10 @@
 Content:
 
-* [Implement a fingerprinting module](implement-a-fingerprinting-module)
-* [callback_next_step](callback_next_step)
-* [Certificate check and SNI](certificate-check-and-sni)
-* [Overwrite socket arguments](overwrite-socket-arguments)
-* [Examples](examples)
+* [Implement a fingerprinting module](#implement-a-fingerprinting-module)
+* [callback_next_step](#callback_next_step)
+* [Certificate check and SNI](#certificate-check-and-sni)
+* [Overwrite socket arguments](#overwrite-socket-arguments)
+* [Examples](#examples)
 
 # Implement a fingerprinting module
 
