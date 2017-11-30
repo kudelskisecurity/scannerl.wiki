@@ -24,7 +24,7 @@ Erlang/OTP can be installed by
 * using Erlang/OTP official packages (see [Erlang downloads](https://www.erlang-solutions.com/resources/download.html))
 * using [kerl](https://github.com/kerl/kerl) which allows to have multiple versions of Erlang/OTP in parallel (a bit like virtualenv for Python).
 
-If no package are available for your platform (or it is using an incompatible version), use [kerl](https://github.com/kerl/kerl):
+If no package is available for your platform (or it is using an incompatible version), use [kerl](https://github.com/kerl/kerl):
 ```bash
 $ curl -O https://raw.githubusercontent.com/kerl/kerl/master/kerl
 $ chmod +x kerl
