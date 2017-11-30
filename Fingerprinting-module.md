@@ -56,7 +56,7 @@ Different elements from the [args](https://github.com/kudelskisecurity/scannerl/
 * `Args#args.packetrcv` is a counter that is set before each callback to the number of packets received.
 * `Args#args.target` is the target.
 * `Args#args.datarcv` is the payload received from the remote host.
-* `Args#args.tgtarg` is the target specific argument (see [usage](https://github.com/kudelskisecurity/scannerl/wiki/Usage))
+* `Args#args.tgtarg` is the target specific argument (see [usage](https://github.com/kudelskisecurity/scannerl/wiki/Usage)).
 
 See the [args record](https://github.com/kudelskisecurity/scannerl/blob/master/src/includes/args.hrl) for more info on the available fields.
 
@@ -64,11 +64,13 @@ See the [args record](https://github.com/kudelskisecurity/scannerl/blob/master/s
 
 For modules of type *ssl*, the following additional options are available:
 
-* `{sslcheck, true}`: check the certificate validity
-* `{sslcheck, full}`: the above plus the domain check
-* `{sslcheck, false}`: disable ssl checking
-* `{sni, disable}`: disable SNI
-* `{sni, enable}`: enable SNI
+* `{sslcheck, true}`: check the certificate validity.
+* `{sslcheck, full}`: the above plus the domain check.
+* `{sslcheck, false}`: disable ssl checking.
+* `{sslcheck, retry}`: starts with `{sslcheck,full}` and retry with `{sslcheck,false}` in case of error.
+* `{sni, disable}`: disable SNI.
+* `{sni, enable}`: enable SNI.
+* `{sni, retry}`: starts with `{sni,enable}` and retry with `{sni,disable}` in case of error.
 
 These can be provided through the `get_default_args` function in the `fsmopts` fields, for example:
 ```erlang
