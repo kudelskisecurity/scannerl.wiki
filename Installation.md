@@ -1,7 +1,8 @@
 Content:
 * [Erlang/OTP installation](#erlang-installation)
-* [Build scannerl](#build-scannerl)
-* [Install on specific distributions](#install-on-specific-distributions)
+* [Scannerl packages](scannerl-packages)
+* [Build scannerl from source](#build-scannerl-from-source)
+* [Install from source on specific distributions](#install-from-source-on-specific-distributions)
   * [Ubuntu/Debian](#ubuntu-debian)
   * [Arch linux](#arch-linux)
   * [Kali](#kali)
@@ -33,7 +34,13 @@ $ ./kerl install 20.1 ~/.kerl/20.1
 
 That version of Erlang/OTP needs to be activated (for the current shell only) with `source ~/.kerl/20.1/activate`.
 
-# Build scannerl
+# Scannerl packages
+
+Packages for scannerl are available in the [releases](https://github.com/kudelskisecurity/scannerl/releases).
+
+Choose the one matching your version.
+
+# Build scannerl from source
 
 ```bash
 $ git clone https://github.com/kudelskisecurity/scannerl.git
@@ -41,7 +48,7 @@ $ cd scannerl
 $ ./build.sh
 ```
 
-# Install on specific distributions
+# Install from source on specific distributions
 
 ## Debian/Ubuntu
 
