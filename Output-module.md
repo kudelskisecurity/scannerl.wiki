@@ -1,8 +1,8 @@
 Content:
 
-* [Implement an output module](implement-an-output-module)
-* [Output modes](output-modes)
-* [Examples](examples)
+* [Implement an output module](#implement-an-output-module)
+* [Output modes](#output-modes)
+* [Examples](#examples)
 
 # Implement an output module
 
