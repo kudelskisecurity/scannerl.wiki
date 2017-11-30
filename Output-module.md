@@ -9,7 +9,7 @@ Content:
 Scannerl is modular and one can add his/her own output module(s).
 
 Output modules can be selected using the `-o` switch from the CLI:
-```
+```bash
 ./scannerl -m fp_httpbg -d google.com -o out_stdout,out_file:/tmp/results
 ```
 
