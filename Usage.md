@@ -1,9 +1,9 @@
 Content:
-* [Target specification](target-specification)
-* [Target distribution](target-distribution)
-* [Port specification](port-specification)
-* [Communication with scannerl](communication-with-scannerl)
-* [Debugging](debugging)
+* [Target specification](#target-specification)
+* [Target distribution](#target-distribution)
+* [Port specification](#port-specification)
+* [Communication with scannerl](#communication-with-scannerl)
+* [Debugging](#debugging)
 
 # Target specification
 
