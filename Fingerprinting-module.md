@@ -40,7 +40,7 @@ The return value gives information to scannerl on what to do next. The different
 * **results** instructs scannerl that the fingerprinting is done and some results need to be forwarded to output. Its format is `{result, Result}`. See [readme](https://github.com/kudelskisecurity/scannerl#result-format) for more info on the result format.
 
 A typical implementation:
-```
+```erlang
 callback_next_step(Args) when Args#args.moddata == undefined ->
   % TODO
   {continue, Args#args.maxpkt, "TODO", true};
@@ -71,7 +71,7 @@ For modules of type *ssl*, the following additional options are available:
 * `{sni, enable}`: enable SNI
 
 These can be provided through the `get_default_args` function in the `fsmopts` fields, for example:
-```
+```erlang
 ...
 -define(SSLOPTS, [{sslcheck,false}, {sni,retry}]).
 ...
