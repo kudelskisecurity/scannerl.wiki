@@ -49,7 +49,7 @@ One can then send message to scannerl on this port to trigger specific actions.
 * `abort`: abort the scan
 
 Here's an example on how to send a message:
-```
+```bash
 echo -n "abort" | nc -4u -q1 127.0.0.1 57005
 echo -n "progress" | nc -4u -q1 127.0.0.1 57005
 ```
