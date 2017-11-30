@@ -1,10 +1,10 @@
 Content:
-* [Erlang/OTP installation](erlang-otp-installation)
-* [Build scannerl](build-scannerl)
-* [Install on specific distributions](install-on-specific-distributions)
-  * [Ubuntu/Debian](ubuntu-debian)
-  * [Arch linux](arch-linux)
-  * [Kali](kali)
+* [Erlang/OTP installation](#erlang-otp-installation)
+* [Build scannerl](#build-scannerl)
+* [Install on specific distributions](#install-on-specific-distributions)
+  * [Ubuntu/Debian](#ubuntu-debian)
+  * [Arch linux](#arch-linux)
+  * [Kali](#kali)
 
 You need to have Erlang/OTP (at least v.18) installed in order to use or build scannerl.
 
