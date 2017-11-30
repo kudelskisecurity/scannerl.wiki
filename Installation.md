@@ -1,5 +1,5 @@
 Content:
-* [Erlang/OTP installation](#erlang-otp-installation)
+* [Erlang/OTP installation](#erlang-installation)
 * [Build scannerl](#build-scannerl)
 * [Install on specific distributions](#install-on-specific-distributions)
   * [Ubuntu/Debian](#ubuntu-debian)
@@ -10,9 +10,9 @@ You need to have Erlang/OTP (at least v.18) installed in order to use or build s
 
 Scannerl has been tested on Ubuntu 16.04, Debian stretch and testing, Arch linux and Kali. It should also build and run in any other linux distributions.
 
-# Erlang/OTP installation
+# Erlang installation
 
-Scannerl needs erlang/OTP version v.18 at least in order to run.
+Scannerl needs Erlang/OTP version v.18 at least in order to run.
 The current installed version can be checked with
 ```bash
 $ erl -eval 'erlang:display(erlang:system_info(otp_release)), halt().' -noshell
