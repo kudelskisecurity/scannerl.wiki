@@ -6,6 +6,8 @@ Content:
 * [Overwrite socket arguments](#overwrite-socket-arguments)
 * [Examples](#examples)
 
+---
+
 # Implement a fingerprinting module
 
 All fingerprinting modules are based on the [fp_module](https://github.com/kudelskisecurity/scannerl/blob/master/src/fpmodules/fp_module.erl) behavior. Therefore any fingerprinting module must implement the following functions:
