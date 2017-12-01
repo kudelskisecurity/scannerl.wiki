@@ -7,6 +7,8 @@ Content:
   * [Arch linux](#arch-linux)
   * [Kali](#kali)
 
+---
+
 You need to have Erlang/OTP (at least v.18) installed in order to use or build scannerl.
 
 Scannerl has been tested on Ubuntu 16.04, Debian stretch and testing, Arch linux and Kali. It should also build and run in any other linux distributions.
