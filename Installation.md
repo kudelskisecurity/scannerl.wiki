@@ -58,7 +58,7 @@ $ ./build.sh
 $ sudo apt install erlang erlang-src rebar
 ```
 
-Then build scannerl (see [above](build-scannerl))
+Then build scannerl (see [above](#build-scannerl))
 
 ## Arch linux
 
@@ -66,7 +66,7 @@ Then build scannerl (see [above](build-scannerl))
 $ sudo pacman -S erlang-nox rebar
 ```
 
-Then build scannerl (see [above](build-scannerl))
+Then build scannerl (see [above](#build-scannerl))
 
 ## Kali
 
