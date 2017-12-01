@@ -5,6 +5,8 @@ Content:
 * [Communication with scannerl](#communication-with-scannerl)
 * [Debugging](#debugging)
 
+---
+
 # Target specification
 
 Targets can be provided either directly on the command line separated by a comma or through a file. There's two main types of target: *IP* (a valid IPv4 address) or *domain* (a valid domain).
