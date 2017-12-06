@@ -62,6 +62,12 @@ Then build scannerl (see [above](#build-scannerl-from-source))
 
 ## Arch linux
 
+Scannerl is available on aur (https://aur.archlinux.org/packages/scannerl/).
+```bash
+$ yaourt -S scannerl
+```
+
+It can also be install from source directly:
 ```bash
 $ sudo pacman -S erlang-nox rebar
 ```
