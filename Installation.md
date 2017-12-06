@@ -69,7 +69,7 @@ Scannerl is available on aur (https://aur.archlinux.org/packages/scannerl/).
 $ yaourt -S scannerl
 ```
 
-It can also be install from source directly:
+It can also be installed from source directly:
 ```bash
 $ sudo pacman -S erlang-nox rebar
 ```
