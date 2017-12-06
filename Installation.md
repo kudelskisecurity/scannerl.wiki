@@ -42,6 +42,8 @@ Packages for scannerl are available in the [releases](https://github.com/kudelsk
 
 Choose the one matching your version.
 
+It is also available on aur for arch linux users: https://aur.archlinux.org/packages/scannerl/
+
 # Build scannerl from source
 
 ```bash
