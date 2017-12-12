@@ -37,7 +37,7 @@ The port could be specified using three different ways:
 
 * (1) through `<target>:<port>` (see above)
 * (2) through the CLI `-p <port>` switch
-* (3) from the default port defined in the fingerprinting module (`-define(PORT, ...)`) directive in the module source file)
+* (3) from the default port defined in the fingerprinting module (`-define(PORT, ...)` directive in the module source file)
 
 Option `(1)` overwrites option `(2)` which overwrites option `(3)`
 
