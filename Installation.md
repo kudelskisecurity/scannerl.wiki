@@ -1,7 +1,7 @@
 Content:
 * [Erlang/OTP installation](#erlang-installation)
 * [Scannerl packages](#scannerl-packages)
-  * [Ubuntu/Debian](#ubuntu-debian)
+  * [Debian/Ubuntu](#debian-ubuntu)
   * [Arch linux](#arch-linux)
   * [Opensuse/Centos/Redhat](#opensuse-centos-redhat)
 * [Build scannerl from source](#build-scannerl-from-source)
