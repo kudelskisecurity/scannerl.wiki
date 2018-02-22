@@ -6,6 +6,7 @@ Content:
   * [Ubuntu/Debian](#ubuntu-debian)
   * [Arch linux](#arch-linux)
   * [Kali](#kali)
+  * [RPM](#rpm)
 
 ---
 
@@ -120,3 +121,7 @@ source /opt/kerl/20.1/activate
 _EOF
 $ sudo chmod +x /usr/local/bin/scannerl
 ```
+
+# RPM
+
+RPM packages (Opensuse, Centos, Redhat) are available under https://build.opensuse.org/package/show/home:chapeaurouge/scannerl.
