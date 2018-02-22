@@ -75,7 +75,6 @@ Then build scannerl (see [above](#build-scannerl-from-source))
 
 ## Arch
 
-It can also be installed from source directly:
 ```bash
 $ sudo pacman -S erlang-nox rebar git openssh
 ```
