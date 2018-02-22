@@ -64,14 +64,13 @@ Then build scannerl (see [above](#build-scannerl-from-source))
 
 ## Arch linux
 
-Scannerl is available on aur (https://aur.archlinux.org/packages/scannerl/).
-```bash
-$ yaourt -S scannerl
-```
+Scannerl is available on aur
+* [scannerl](https://aur.archlinux.org/packages/scannerl/)
+* [scannerl-git](https://aur.archlinux.org/packages/scannerl-git/)
 
 It can also be installed from source directly:
 ```bash
-$ sudo pacman -S erlang-nox rebar
+$ sudo pacman -S erlang-nox rebar git openssh
 ```
 
 Then build scannerl (see [above](#build-scannerl-from-source))
