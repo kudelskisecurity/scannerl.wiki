@@ -6,7 +6,7 @@ Content:
   * [Opensuse/Centos/Redhat](#opensuse-centos-redhat)
 * [Build scannerl from source](#build-scannerl-from-source)
 * [Install from source on specific distributions](#install-from-source-on-specific-distributions)
-  * [Ubuntu/Debian](#ubuntu-debian)
+  * [Debian-based](#debian-based)
   * [Arch](#arch)
   * [Kali](#kali)
 
@@ -65,7 +65,7 @@ $ ./build.sh
 
 # Install from source on specific distributions
 
-## Debian Ubuntu
+## Debian-based
 
 ```bash
 $ sudo apt install erlang erlang-src rebar
