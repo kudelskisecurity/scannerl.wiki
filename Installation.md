@@ -7,7 +7,7 @@ Content:
 * [Build scannerl from source](#build-scannerl-from-source)
 * [Install from source on specific distributions](#install-from-source-on-specific-distributions)
   * [Ubuntu/Debian](#ubuntu-debian)
-  * [Arch](#arch-linux)
+  * [Arch](#arch)
   * [Kali](#kali)
 
 ---
