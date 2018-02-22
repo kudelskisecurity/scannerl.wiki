@@ -7,7 +7,7 @@ Content:
 * [Build scannerl from source](#build-scannerl-from-source)
 * [Install from source on specific distributions](#install-from-source-on-specific-distributions)
   * [Ubuntu/Debian](#ubuntu-debian)
-  * [Arch linux](#arch-linux)
+  * [Arch](#arch-linux)
   * [Kali](#kali)
 
 ---
@@ -41,7 +41,7 @@ That version of Erlang/OTP needs to be activated (for the current shell only) wi
 
 # Scannerl packages
 
-## Debian/Ubuntu
+## Debian Ubuntu
 
 DEB Packages are available in the [releases](https://github.com/kudelskisecurity/scannerl/releases).
 
@@ -51,7 +51,7 @@ Scannerl is available on aur
 * [scannerl](https://aur.archlinux.org/packages/scannerl/)
 * [scannerl-git](https://aur.archlinux.org/packages/scannerl-git/)
 
-## Opensuse/Centos/Redhat
+## Opensuse Centos Redhat
 
 RPM packages (Opensuse, Centos, Redhat) are available under https://build.opensuse.org/package/show/home:chapeaurouge/scannerl.
 
@@ -65,7 +65,7 @@ $ ./build.sh
 
 # Install from source on specific distributions
 
-## Debian/Ubuntu
+## Debian Ubuntu
 
 ```bash
 $ sudo apt install erlang erlang-src rebar
@@ -73,7 +73,7 @@ $ sudo apt install erlang erlang-src rebar
 
 Then build scannerl (see [above](#build-scannerl-from-source))
 
-## Arch linux
+## Arch
 
 It can also be installed from source directly:
 ```bash
