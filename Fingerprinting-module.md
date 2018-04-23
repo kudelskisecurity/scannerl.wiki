@@ -59,6 +59,7 @@ Different elements from the [args](https://github.com/kudelskisecurity/scannerl/
 * `Args#args.target` is the target.
 * `Args#args.datarcv` is the payload received from the remote host.
 * `Args#args.tgtarg` is the target specific argument (see [usage](https://github.com/kudelskisecurity/scannerl/wiki/Usage)).
+* `Args#args.ipaddr` will contain the IP address of the target (is equal to `Args#args.target` in case of IP and equal to the looked up IP in case of a domain).
 
 See the [args record](https://github.com/kudelskisecurity/scannerl/blob/master/src/includes/args.hrl) for more info on the available fields.
 
